@@ -1,0 +1,9 @@
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\bin\Debug\SimuladorGrafosSimple.exe.config
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\bin\Debug\SimuladorGrafosSimple.exe
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\bin\Debug\SimuladorGrafosSimple.pdb
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\obj\Debug\SimuladorGrafosSimple.csproj.AssemblyReference.cache
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\obj\Debug\SimuladorGrafosSimple.Properties.Resources.resources
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\obj\Debug\SimuladorGrafosSimple.csproj.GenerateResource.cache
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\obj\Debug\SimuladorGrafosSimple.csproj.CoreCompileInputs.cache
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\obj\Debug\SimuladorGrafosSimple.exe
+D:\Clases\ciclo 1 2026\PED\Proyecto de Catedra 1\SimuladorGrafosSimple\obj\Debug\SimuladorGrafosSimple.pdb
